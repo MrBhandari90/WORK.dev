@@ -1,0 +1,27 @@
+node_modules/
+dist/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+**/google-services.json
+**/local.properties
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+
+# Generated Android and Gradle outputs
+android/.gradle/
+android/**/build/
+*.apk
+*.aab
+*.aar
+
+# IDE and logs
+.idea/
+*.iml
+*.log
